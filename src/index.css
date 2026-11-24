@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cobalt: #4039DB;
+  --color-lime: #D5F36A;
+  --color-chalk: #F1EFE8;
+  --color-ink: #171717;
+  --color-silver: #B9B8B3;
+
+  --font-display: "Archivo Black", "Space Grotesk", sans-serif;
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-sans: "DM Sans", sans-serif;
+  --font-editorial: "Instrument Serif", Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F1EFE8;
+    color: #171717;
+    font-family: "DM Sans", sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #F1EFE8;
+    color: #171717;
+  }
+
+  ::selection {
+    background-color: #D5F36A;
+    color: #171717;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.writing-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+.clip-hero-architectural {
+  clip-path: polygon(8% 0%, 100% 0%, 100% 88%, 84% 100%, 0% 100%, 0% 14%);
+}
+
+.clip-editorial-cut {
+  clip-path: polygon(0 0, 92% 0, 100% 12%, 100% 100%, 0 100%);
+}
+
+.clip-editorial-slant {
+  clip-path: polygon(0 6%, 100% 0, 100% 94%, 0 100%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle horizontal scrollbar hiding for curated editorial rails */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
