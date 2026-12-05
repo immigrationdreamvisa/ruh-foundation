@@ -13,6 +13,7 @@ const PRIMARY_LINKS = [
   { label: 'Impact', to: '/impact' },
   { label: 'Stories', to: '/stories' },
   { label: 'Get Involved', to: '/get-involved' },
+  { label: 'Careers', to: '/careers' },
 ];
 
 const OVERLAY_INDEX = [
@@ -24,7 +25,8 @@ const OVERLAY_INDEX = [
   { num: '06', label: 'Get Involved', to: '/get-involved', note: 'Volunteers, Fundraisers & Community' },
   { num: '07', label: 'Events', to: '/events', note: 'Signature Posters & Benefit Gatherings' },
   { num: '08', label: 'Ways to Donate', to: '/donate', note: 'Monthly, Major, Legacy & Tribute Giving' },
-  { num: '09', label: 'Contact', to: '/contact', note: '103 Hospital Drive · Main Mall, RUH' },
+  { num: '09', label: 'Careers', to: '/careers', note: 'Open Roles & Offer Letter Verification' },
+  { num: '10', label: 'Contact', to: '/contact', note: '103 Hospital Drive · Main Mall, RUH' },
 ];
 
 export const FloatingNav: React.FC = () => {

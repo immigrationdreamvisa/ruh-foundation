@@ -24,12 +24,15 @@ import { GetInvolvedPage } from './pages/GetInvolvedPage';
 import { DonatePage } from './pages/DonatePage';
 import { EventsPage } from './pages/EventsPage';
 import { ContactPage } from './pages/ContactPage';
+import { CareersPage } from './pages/CareersPage';
 
 const ScrollToTop: React.FC = () => {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
   useEffect(() => {
-    window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
-  }, [pathname]);
+    if (!hash) {
+      window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+    }
+  }, [pathname, hash]);
   return null;
 };
 
@@ -57,6 +60,8 @@ const AnimatedRoutes: React.FC = () => {
           <Route path="/get-involved" element={<GetInvolvedPage />} />
           <Route path="/donate" element={<DonatePage />} />
           <Route path="/events" element={<EventsPage />} />
+          <Route path="/careers" element={<CareersPage />} />
+          <Route path="/verify-offer" element={<Navigate to="/careers#verify-offer" replace />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

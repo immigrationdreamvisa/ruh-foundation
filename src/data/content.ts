@@ -665,3 +665,77 @@ export const CONTACT_INFO = {
   charitableNumber: '11927 9131 RR0001',
   coordinates: '52.1324° N, 106.6406° W',
 };
+
+export interface CareerOpening {
+  id: string;
+  number: string;
+  title: string;
+  department: 'Philanthropy' | 'Operations' | 'Communications';
+  type: string;
+  location: string;
+  summary: string;
+  responsibilities: string[];
+}
+
+export const CAREER_OPENINGS: CareerOpening[] = [
+  {
+    id: 'senior-philanthropy-officer',
+    number: '01',
+    title: 'Senior Philanthropy Officer — Major & Legacy Gifts',
+    department: 'Philanthropy',
+    type: 'Full-Time · Permanent',
+    location: 'Saskatoon, SK · Main Mall Office',
+    summary:
+      'Partner with visionary donors, families, and clinical chairs to structure transformational gifts supporting Royal University Hospital priority campaigns.',
+    responsibilities: [
+      'Manage a dedicated portfolio of major gift and planned legacy donors across Saskatchewan.',
+      'Collaborate with medical leadership in Cardiology, Neurology, and Trauma to frame funding cases.',
+      'Lead bespoke stewardship reporting and donor recognition experiences.',
+    ],
+  },
+  {
+    id: 'annual-giving-specialist',
+    number: '02',
+    title: 'Annual Giving & Community Campaigns Specialist',
+    department: 'Philanthropy',
+    type: 'Full-Time · Permanent',
+    location: 'Saskatoon, SK · Hybrid',
+    summary:
+      'Design and execute multi-channel donor appeals, grateful patient tributes, and community fundraising partnerships across the province.',
+    responsibilities: [
+      'Grow monthly donor retention and seasonal hospital giving campaigns.',
+      'Support community organizers hosting runs, galas, and workplace drives.',
+      'Analyze campaign conversion metrics and donor journey milestones.',
+    ],
+  },
+  {
+    id: 'editorial-communications-lead',
+    number: '03',
+    title: 'Editorial & Impact Communications Strategist',
+    department: 'Communications',
+    type: 'Full-Time · Permanent',
+    location: 'Saskatoon, SK · Main Mall Office',
+    summary:
+      'Translate complex clinical breakthroughs and patient resilience stories into compelling editorial journalism, impact reports, and digital campaigns.',
+    responsibilities: [
+      'Interview physicians, clinician-scientists, and grateful patients for Foundation publications.',
+      'Produce annual donor impact ledgers and campaign launch storytelling.',
+      'Maintain cohesive visual and editorial standards across print and web.',
+    ],
+  },
+  {
+    id: 'donor-database-operations-coordinator',
+    number: '04',
+    title: 'Donor Systems & Gift Administration Coordinator',
+    department: 'Operations',
+    type: 'Full-Time · Permanent',
+    location: 'Saskatoon, SK · Main Mall Office',
+    summary:
+      'Ensure precision gift processing, CRA charitable tax receipting, and financial reconciliation across all Foundation endowments and funds.',
+    responsibilities: [
+      'Oversee daily gift entry, tribute acknowledgments, and audit-ready CRM hygiene.',
+      'Coordinate monthly donor pledges and corporate matching disbursements.',
+      'Support Finance & Audit Committee reporting with transparent fund tracking.',
+    ],
+  },
+];
